@@ -7,8 +7,7 @@
     <meta property="og:title" content="NovaDock | Cladinus">
     <meta property="og:description" content="A free floating dock for Windows 11.">
     <title>NovaDock | Cladinus</title>
-    <link rel="icon" type="image/png" href="assets/Cladinus.png">
-    <link rel="icon" href="assets/NovaDock.png">
+    <link rel="icon" href="assets/NovaDock2.png">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -43,7 +42,7 @@
 
     <main>
         <section class="hero" id="home">
-            <img class="hero-icon" src="assets/NovaDock.png" alt="" width="84" height="84">
+            <img class="hero-icon" src="assets/NovaDockIcon.png" alt="" width="84" height="84">
             <p class="eyebrow">DESKTOP · WINDOWS 11 · FREE</p>
             <h1>Your taskbar, <span>reimagined.</span></h1>
             <p class="hero-description">
@@ -59,8 +58,8 @@
             <div class="hero-decor" aria-hidden="true"></div>
         </section>
 
-        <!-- Add a screenshot or GIF here once you have one:
-        <section class="shot"><img src="assets/novadock-screenshot.png" alt="NovaDock on a Windows 11 desktop"></section> -->
+        <!-- Add a screenshot or GIF here once you have one: -->
+        <!-- <section class="shot"><img src="assets/novadock-screenshot.png" alt="NovaDock on a Windows 11 desktop"></section> -->
 
         <section class="apps-section">
             <div class="section-heading" id="features">
@@ -98,15 +97,15 @@
                 </article>
                 <article class="app-card">
                     <h3>Make it yours</h3>
-                    <p class="app-description">Colours, opacity, corner radius, sizes, spacing and animation, all with a live preview before you save.</p>
+                    <p class="app-description">Light and dark themes, custom colours, opacity or frosted-glass blur, corner radius, sizes, spacing and animation, all with a live preview before you save.</p>
                 </article>
                 <article class="app-card">
                     <h3>Multi-monitor</h3>
-                    <p class="app-description">A dock on every display, and it steps aside for fullscreen apps and games.</p>
+                    <p class="app-description">A dock on every display, or only the ones you choose, and it steps aside for fullscreen apps and games.</p>
                 </article>
                 <article class="app-card">
                     <h3>Pin, reorder, launch</h3>
-                    <p class="app-description">Pin your favourite apps, drag to rearrange, and see at a glance which windows are focused, minimized or need attention.</p>
+                    <p class="app-description">Pin your favourite apps, drag to rearrange, and see at a glance which windows are focused, minimized or need attention. Too many apps for one row? The dock pages through them and follows the app you are using.</p>
                 </article>
             </div>
         </section>
@@ -133,8 +132,7 @@
             <p class="fineprint">
                 Because NovaDock hides the taskbar and handles tray icons, Windows SmartScreen or
                 your antivirus may show a warning for a new independent app. If it does, you can
-                verify your download with the checksum below and follow the steps in <a href="#faq">
-                FAQ</a> for help.
+                verify your download with the checksum below and follow the steps in <a href="#faq">FAQ</a> for help.
             </p>
         </section>
 
@@ -153,7 +151,8 @@
                 </p>
 
                 <p id="release-error-novadock" class="release-error" hidden>
-                    Couldn't load the latest release right now.
+                    Couldn't load the latest release right now. You can get it from the
+                    <a href="https://github.com/Cladinus/NovaDock-Releases/releases" target="_blank" rel="noopener noreferrer">releases page ↗</a>.
                 </p>
 
                 <p class="fineprint">
@@ -192,7 +191,7 @@
                     <p>That is Smart App Control, a Windows 11 feature that blocks apps without a trusted signature,
                     with no way to allow a single app. NovaDock isn't signed yet, so on PCs where Smart App
                     Control is on, Windows blocks it.</p>
-                    <p>Your options are to wait for the Microsoft Store version, or to turn Smart App Control off in
+                    <p>Your options are to wait for the signed version, or to turn Smart App Control off in
                     <strong>Windows Security &gt; App &amp; browser control &gt; Smart App Control</strong>. Turning it off
                     lowers your protection against unsigned programs, so only do that if you're comfortable with it.
                     On recent Windows 11 updates you can turn it back on later; on older versions you can't without
@@ -200,11 +199,11 @@
                 </details>
                 <details>
                     <summary>Does NovaDock work on Windows 10?</summary>
-                    <p>No. NovaDock is built for Windows 11. Windows 10 handles volume, network, notifications and tray icons differently, so only the basic dock would work there.</p>
+                    <p>No. NovaDock is built for Windows 11. Windows 10 handles volume, network, notifications, tray icons, and many other features differently, so only the basic dock would work there.</p>
                 </details>
                 <details>
                     <summary>How do I get my normal taskbar back?</summary>
-                    <p>Right-click the NovaDock tray icon and choose Close NovaDock, or just uninstall it. If NovaDock ever crashes or is ended in Task Manager, the watchdog restores your taskbar automatically.</p>
+                    <p>Open NovaDock's settings and choose Restore normal taskbar, right-click the NovaDock tray icon and choose Close NovaDock, or just uninstall it. If NovaDock ever crashes or is ended in Task Manager, the watchdog restores your taskbar automatically.</p>
                 </details>
                 <details>
                     <summary>Is it free?</summary>
@@ -243,7 +242,7 @@
         <div id="pages">
             <a href="index.html">Home</a>
             <a href="#home">NovaDock</a>
-            <a href="novafilesobserver.html">NovaFilesObserver</a>
+            <a href="novafilesobserver.html">Nova Files Observer</a>
             <a href="support.html">Support</a>
         </div>
         <p>© <span id="year"></span> Cladinus. All rights reserved.</p>
