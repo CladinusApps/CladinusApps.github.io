@@ -7,8 +7,7 @@
     <meta property="og:title" content="Nova Files Observer | Cladinus">
     <meta property="og:description" content="Instant file search for Windows and Linux, with live updates.">
     <title>Nova Files Observer | Cladinus</title>
-    <link rel="icon" type="image/png" href="assets/Cladinus.png">
-    <link rel="icon" href="assets/NovaFilesObserver.png">
+    <link rel="icon" href="assets/NovaFilesObserverIcon.png">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -21,7 +20,6 @@
                 <a href="#features">Features</a>
                 <a href="#safety">Safety</a>
                 <a href="#faq">FAQ</a>
-                <a href="support.html">Support</a>
             </nav>
             <a href="#download" class="nav-btn">Get Nova Files Observer ↗</a>
         </section>
@@ -36,7 +34,6 @@
             <a href="#features">Features</a>
             <a href="#safety">Safety</a>
             <a href="#faq">FAQ</a>
-            <a href="support.html">Support</a>
             <a href="#download">Download</a>
         </nav>
     </header>
@@ -45,7 +42,7 @@
         <section class="hero" id="home">
             <!-- Put your app icon at assets/NovaFilesObserverIcon.png (or change the file name here and in the head) -->
             <img class="hero-icon" src="assets/NovaFilesObserver.png" alt="" width="84" height="84">
-            <p class="eyebrow">UTILITY · WINDOWS · LINUX</p>
+            <p class="eyebrow">DESKTOP · WINDOWS · LINUX</p>
             <h1>Find any file, <span>instantly.</span></h1>
             <p class="hero-description">
                 Nova Files Observer indexes your drives and searches them as you type. When files are
@@ -105,6 +102,10 @@
                     <p class="app-description">Choose what shows up: exclude folders you don't want in the results, and decide whether hidden files and folders are included.</p>
                 </article>
                 <article class="app-card">
+                    <h3>Updates itself</h3>
+                    <p class="app-description">It looks for a new version about once a day and tells you what's new. If you say yes, it downloads the update, checks its SHA-256 checksum and installs it. You can skip a version or turn checking off.</p>
+                </article>
+                <article class="app-card">
                     <h3>Looks the way you like</h3>
                     <p class="app-description">Pick a theme and a 24-hour, 12-hour or relative time format in Settings.</p>
                 </article>
@@ -129,8 +130,8 @@
                     <p class="app-description">It builds its index from file names, sizes and dates. It doesn't read the contents of your files.</p>
                 </article>
                 <article class="app-card">
-                    <h3>No network, no telemetry</h3>
-                    <p class="app-description">Nova Files Observer doesn't connect to the internet and collects no data. Its index and settings stay on your PC.</p>
+                    <h3>No telemetry, and updates you control</h3>
+                    <p class="app-description">Nova Files Observer collects no data and sends nothing about you or your files. The only thing it ever asks the internet for is the latest release on GitHub, about once a day, and you can turn that off in Settings. Its index and settings stay on your PC.</p>
                 </article>
                 <article class="app-card">
                     <h3>Start at sign-in is optional</h3>
@@ -166,20 +167,7 @@
                     <span>Verify in a terminal: <code class="sha-file">sha256sum NovaFilesObserver-linux-x64.tar.gz</code></span>
                 </p>
 
-                <details class="install-help">
-                    <summary>How to install on Linux</summary>
-                    <p>The Linux download is a <code>.tar.gz</code> archive, not an installer program. It holds a
-                    self-contained app, so you don't need to install .NET. Open a terminal in the folder you
-                    downloaded it to, then:</p>
-                    <ol>
-                        <li>Unpack it: <code>tar -xzf NovaFilesObserver-*-linux-x64.tar.gz</code></li>
-                        <li>Go into the new folder: <code>cd NovaFilesObserver-*-linux-x64</code></li>
-                        <li>Install for your user: <code>./install.sh</code></li>
-                    </ol>
-                    <p>To install for all users instead, run <code>sudo PREFIX=/usr/local ./install.sh</code>.
-                    To skip installing, run the <code>NovaFilesObserver</code> file in that folder directly.
-                    To remove it later, run <code>./uninstall.sh</code> from the same folder.</p>
-                </details>
+                <p class="fineprint">New to this? See <a href="#install">How to install</a>.</p>
 
                 <p id="release-error-novafiles" class="release-error" hidden>
                     Couldn't load the latest release right now.
@@ -190,10 +178,43 @@
                     Windows 10 or 11 (64-bit) or 64-bit Linux · Free ·
                     <a href="https://github.com/cladinus/NovaFilesObserver-Releases/releases" target="_blank" rel="noopener noreferrer">All releases ↗</a>
                 </p>
-                <p class="fineprint">
-                    Enjoying Nova Files Observer? <a href="support.html">Support development ↗</a>
-                </p>
             </div>
+        </section>
+
+        <section id="install" class="apps-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">INSTALL</p>
+                    <h2>How to install.</h2>
+                </div>
+                <p class="section-description">A few steps, whichever system you use.</p>
+            </div>
+            <div class="app-grid">
+                <article class="app-card">
+                    <h3>Windows</h3>
+                    <ol class="steps">
+                        <li>Click <strong>Download for Windows</strong> above and save the installer.</li>
+                        <li>Optional: check the download against the SHA-256 shown above, using the PowerShell command beneath it.</li>
+                        <li>Double-click the installer. If Windows shows "Windows protected your PC", click <strong>More info</strong>, then <strong>Run anyway</strong>. The <a href="#faq">FAQ</a> covers what to do if that button is missing.</li>
+                        <li>Follow the installer. Tick the start-at-sign-in box only if you want the app to start hidden in the tray.</li>
+                        <li>Start Nova Files Observer. When Windows asks for administrator rights, choose <strong>Yes</strong> for instant, complete live updates. If you choose No it still works, with a little less coverage.</li>
+                        <li>Wait for the first index to build. The status bar at the bottom shows its progress. After that, just start typing.</li>
+                    </ol>
+                </article>
+                <article class="app-card">
+                    <h3>Linux</h3>
+                    <p class="app-description">The download is a <code>.tar.gz</code> archive that holds a self-contained app, so you don't need to install .NET.</p>
+                    <ol class="steps">
+                        <li>Click <strong>Download for Linux</strong> above and save the archive.</li>
+                        <li>Optional: run <code>sha256sum</code> on the file and compare it with the SHA-256 shown above.</li>
+                        <li>Open a terminal in the folder you saved it to and unpack it: <code>tar -xzf NovaFilesObserver-*-linux-x64.tar.gz</code></li>
+                        <li>Go into the new folder and run the installer: <code>cd NovaFilesObserver-*-linux-x64</code> then <code>./install.sh</code></li>
+                        <li>Start Nova Files Observer from your applications menu. It runs as a normal user and doesn't need root.</li>
+                    </ol>
+                    <p class="app-description">To install for all users, run <code>sudo PREFIX=/usr/local ./install.sh</code> instead. To skip installing, run the <code>NovaFilesObserver</code> file in the unpacked folder directly. To remove it later, run <code>./uninstall.sh</code> from that folder.</p>
+                </article>
+            </div>
+            <p class="fineprint">Once installed, the app can update itself. It always asks first and verifies the download.</p>
         </section>
 
         <section id="faq" class="apps-section">
@@ -255,8 +276,22 @@
                 </details>
                 <details>
                     <summary>Does it collect any data?</summary>
-                    <p>No. It doesn't connect to the internet or send anything anywhere. It indexes file names, sizes
-                    and dates on your own PC and doesn't read what's inside your files.</p>
+                    <p>No. It indexes file names, sizes and dates on your own PC and doesn't read what's inside your
+                    files. The only network connection it makes is to GitHub, to look for a newer version (about once a
+                    day) and to download one if you accept it. Nothing about you or your files is sent, though, like
+                    any download, GitHub can see your IP address. You can turn the check off under
+                    <strong>Settings &gt; Updates</strong>.</p>
+                </details>
+                <details>
+                    <summary>How do updates work?</summary>
+                    <p>When a newer version is out, the app shows what's new and asks whether to update now, later, or
+                    skip that version. If you accept, it downloads the right file for your system, checks its SHA-256
+                    checksum against the one published with the release, and refuses to install it if they don't match.</p>
+                    <p><strong>Windows:</strong> an installed copy runs the new installer for you (Windows may ask for
+                    permission). A portable copy can't replace itself, so it opens this page instead.</p>
+                    <p><strong>Linux:</strong> the program file is replaced in place and the app restarts. If it was
+                    installed system-wide and needs administrator rights, the app shows the one command to run.</p>
+                    <p>You can also check by hand with <strong>Settings &gt; Updates &gt; Check now</strong>.</p>
                 </details>
                 <details>
                     <summary>Is it free?</summary>
@@ -282,9 +317,8 @@
         </div>
         <div id="pages">
             <a href="index.html">Home</a>
-            <a href="novadock.html">NovaDock</a>
+            <a href="cladock.html">Cladock</a>
             <a href="#home">NovaFilesObserver</a>
-            <a href="support.html">Support</a>
         </div>
         <p>© <span id="year"></span> Cladinus. All rights reserved.</p>
     </footer>

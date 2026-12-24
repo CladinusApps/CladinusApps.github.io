@@ -1,8 +1,8 @@
 /* ── Release sources ──────────────────────────────────────
    Change the repo here if either app's releases move. */
-const NOVADOCK_REPO    = "Cladinus/NovaDock-Releases";
-const MEDIAPLAYER_REPO = "Cladinus/MediaPlayerPlusPlus-Releases";   // update if different
-const NOVAFILES_REPO   = "Cladinus/NovaFilesObserver-Releases";
+const CLADOCK_REPO    = "cladinus/Cladock-Releases";
+const MEDIAPLAYER_REPO = "cladinus/MediaPlayerPlusPlus-Releases";   // update if different
+const NOVAFILES_REPO   = "cladinus/NovaFilesObserver-Releases";
 
 /* ── Footer year ───────────────────────────────────────── */
 const yearElement = document.querySelector("#year");
@@ -80,11 +80,11 @@ async function loadRelease({ repo, infoId, buttonId, errorId, shaId, linuxButton
 }
 
 loadRelease({
-    repo: NOVADOCK_REPO,
-    infoId: "release-info-novadock",
-    buttonId: "download-btn-novadock",
-    errorId: "release-error-novadock",
-    shaId: "sha-novadock"
+    repo: CLADOCK_REPO,
+    infoId: "release-info-cladock",
+    buttonId: "download-btn-cladock",
+    errorId: "release-error-cladock",
+    shaId: "sha-cladock"
 });
 loadRelease({
     repo: NOVAFILES_REPO,
